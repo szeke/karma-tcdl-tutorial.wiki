@@ -3,3 +3,6 @@
 1. [[Build Model for titles-list]]
 1. [[Save Your Work]]
 1. [[Review JSON-LD]]
+1. [[Review RDF]]
+1. [[Specify URI Base]]
+1. [[Define URIs]]
