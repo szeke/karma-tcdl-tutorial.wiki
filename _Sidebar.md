@@ -11,3 +11,5 @@
 1. [[Complex Transformations]]
 1. [[Hide Columns]]
 1. [[title-list JSON-LD and RDF]]
+1. [[Apply-R2RML-Model]]
+1. [[Model-Authors-People]]
