@@ -9,3 +9,4 @@
 1. [[Define URIs]]
 1. [[Organize Columns]]
 1. [[Complex Transformations]]
+1. [[Hide Columns]]
