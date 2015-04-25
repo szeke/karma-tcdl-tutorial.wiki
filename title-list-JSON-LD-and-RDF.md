@@ -6,3 +6,10 @@
 
 ![](images/final-jsonld-rdf/03.png)
 
+![](images/final-jsonld-rdf/04.png)
+
+![](images/final-jsonld-rdf/05.png)
+
+![](images/final-jsonld-rdf/06.png)
+
+![](images/final-jsonld-rdf/07.png)
