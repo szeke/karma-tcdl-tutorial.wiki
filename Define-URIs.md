@@ -16,10 +16,10 @@ After specifying the Python script, click `Preview Results` to see if your scrip
 ## Specify Python Script To Create `source_resource_uri`
 ![](images/uris/05.png)
 
-Specify Semantic Type for `aggregation_uri`
+## Specify Semantic Type for `aggregation_uri`
 ![](images/uris/06.png)
 
-Specify Semantic Type for `source_resource_uri`
+## Specify Semantic Type for `source_resource_uri`
 ![](images/uris/07.png)
 
 ![](images/uris/08.png)
