@@ -19,11 +19,12 @@
 
 ![](images/titles-list/08.png)
 
-## Change Link to `XXX`
+## Set Semantic Type for `Publisher`
 ![](images/titles-list/09.png)
 
 ![](images/titles-list/10.png)
 
+## Set Semantic Type for `Date of Publication`
 ![](images/titles-list/11.png)
 
 ![](images/titles-list/12.png)
