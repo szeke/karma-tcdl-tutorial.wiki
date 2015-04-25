@@ -4,6 +4,6 @@
 
 ![](images/hide-columns/02.png)
 
-![](images/hide-columns/02.png)
+![](images/hide-columns/03.png)
 
 
