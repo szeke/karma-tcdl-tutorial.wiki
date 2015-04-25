@@ -7,3 +7,4 @@
 1. [[Specify URI Base]]
 1. [[Define Aggregation]]
 1. [[Define URIs]]
+1. [[Organize Columns]]
