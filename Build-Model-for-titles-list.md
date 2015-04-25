@@ -29,12 +29,15 @@
 
 ![](images/titles-list/12.png)
 
+## Change Link to `TimeSpan1`
 ![](images/titles-list/13.png)
 
 ![](images/titles-list/14.png)
 
+## Set Semantic Type for `Physical Description`
 ![](images/titles-list/15.png)
 
+## Set Semantic Type for `BL Record ID`
 ![](images/titles-list/16.png)
 
 ![](images/titles-list/17.png)
