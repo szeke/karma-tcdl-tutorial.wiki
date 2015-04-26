@@ -15,9 +15,10 @@ Once Karma publishes the model, it gives you a link to it in the heading of the 
 You can click on it to see it, it is long and complicated, as it is meant for processing by machine. 
 
 We recommend right-clicking on the link to download the file to your work area.
-We recommend that you store the model in the same directory where you have your source file, and also recommend you give it the same name.
-The files don't class because the model has extension `ttl`.
 
 ![](images/save-work/02.png)
+
+We recommend that you store the model in the same directory where you have your source file, and also recommend you give it the same name.
+The files don't class because the model has extension `ttl`.
 
 ![](images/save-work/03.png)
