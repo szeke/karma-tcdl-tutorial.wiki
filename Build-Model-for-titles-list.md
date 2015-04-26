@@ -35,7 +35,7 @@ Choose `Change Link`.
 
 ![](images/titles-list/07.png)
 
-Nos the link uses the correct property.
+Now the link uses the correct property.
 
 ![](images/titles-list/08.png)
 
@@ -50,14 +50,28 @@ Nos the link uses the correct property.
 ![](images/titles-list/12.png)
 
 ## Change Link to `TimeSpan1`
+
+The link between `SourceRecord1` and `TimeSpan1` is not using the correct property, so we need to change it.
+
 ![](images/titles-list/13.png)
 
 ![](images/titles-list/14.png)
 
 ## Set Semantic Type for `Physical Description`
+
+Here is an example of what to do when Karma does not offer the appropriate semantic type in the list of options.
+There is an `Edit` button next to each option.
+Look for one that is almost correct, i.e., the property or class are correct and edit that one.
+In some cases, there are no suggestions, so you need to choose `Edit` in the option `property of Class`, which is always there.
+We will cover `uri of Class` later.
+
 ![](images/titles-list/15.png)
 
 ## Set Semantic Type for `BL Record ID`
+
 ![](images/titles-list/16.png)
+
+Now the model for the source is almost complete.
+Before continuing to flesh it our, let's practice saving your work.
 
 ![](images/titles-list/17.png)
