@@ -10,7 +10,11 @@ We are going to define a new `collection_title` column that combines  `Part of S
 
 ![](images/complex-transforms/02.png)
 
+Here is the new column with the combined values.
+
 ![](images/complex-transforms/03.png)
+
+Now we model it.
 
 ![](images/complex-transforms/04.png)
 
