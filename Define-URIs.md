@@ -60,7 +60,13 @@ Follow a similar procedure to define the URI for source record.
 
 After defining the new columns to hold the URIs, we are ready to extend the model to make use of these URIs.
 
+Click on the `source_resource_uri` column and select the `Set Semantic Type` command.
+Then, select the `Edit` button in the `uri of Class` option and select the `dpla:SourceResource` class.
+
 ![](images/uris/07.png)
+
+Once you click `Save` a new link will appear in your model to record the URI setting.
+Note: the screenshot also includes the URI for `Aggregation`, this is a mistake in the screenshot.
 
 ![](images/uris/08.png)
 
