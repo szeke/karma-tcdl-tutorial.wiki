@@ -7,19 +7,35 @@ To specify the semantic type for a column, click on the column heading and choos
 
 ![](images/titles-list/01.png)
 
+When Karma has been trained on similar sources, it proposes semantic types for the column based on the values in the column. Often, the appropriate option is in the list of choices.
+
 ![](images/titles-list/02.png)
+
+Once you dismiss the semantic type dialogue box, Karma adds the corresponding semantic type to the model.
 
 ![](images/titles-list/03.png)
 
 ## Set Semantic Type for `Place of Publication`
+
 ![](images/titles-list/04.png)
+
+In addition to adding the semantic type for `Place of Publication` to the model, Karma connects the new semantic type to existing nodes in the model. 
+Karma uses the domain and range declarations in the ontology to propose the links, which are shown as dashed lines.
 
 ![](images/titles-list/05.png)
 
 ## Change Link to `Place1`
+
+The proposed link is incorrect, so we need to change it.
+Click on the link and select an option to modify the link.
+In this case the `From` and `To` are correct as the link is connecting the nodes correctly, but the property on the link is incorrect.
+Choose `Change Link`.
+
 ![](images/titles-list/06.png)
 
 ![](images/titles-list/07.png)
+
+Nos the link uses the correct property.
 
 ![](images/titles-list/08.png)
 
