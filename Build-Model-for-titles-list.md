@@ -1,6 +1,9 @@
-# Build Model for titles-list
+# Build Model for `titles-list`
+
+We are going to build the model for this source step by step.
 
 ## Set Semantic Type for `Title Name`
+To specify the semantic type for a column, click on the column heading and choose the `Set Semantic Type` option.
 ![](images/titles-list/01.png)
 
 ![](images/titles-list/02.png)
