@@ -1,6 +1,12 @@
 # Complex Transformations
 
+Often, you need to combine columns to create a single value you want to model, or you want to split one column into several columns, or you want to clean up dirty data.
+
+In our data source we have two columns, `Part of Series` and `Number in Series` that contain information that we would like to combine as a description of the collection.
+ 
 ![](images/complex-transforms/01.png)
+
+We are going to define a new `collection_title` column that combines  `Part of Series` and `Number in Series`.
 
 ![](images/complex-transforms/02.png)
 
