@@ -24,9 +24,9 @@ Now we model it.
 
 ![](images/complex-transforms/07.png)
 
-Let's define a URI for `Collection`
-
 ![](images/complex-transforms/08.png)
+
+Let's define a URI for `Collection`
 
 ![](images/complex-transforms/09.png)
 
