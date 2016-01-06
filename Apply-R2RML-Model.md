@@ -1,7 +1,7 @@
 # Apply R2RML Model
 
 ## Start Karma and Load Full `titles-list` File
-Make sure to select the `titles-list.csv` file from the `raw` folder, which includes the full dataset.
+Make sure to select the `titles-list.csv` file from the `raw` folder, which includes the full dataset. 
 ![](images/apply-model/01.png)
 
 ## Select `Apply R2RML Model From File`
