@@ -66,7 +66,6 @@ Then, select the `Edit` button in the `uri of Class` option and select the `dpla
 ![](images/uris/07.png)
 
 Once you click `Save` a new link will appear in your model to record the URI setting.
-Note: the screenshot also includes the URI for `Aggregation`, this is a mistake in the screenshot.
 
 ![](images/uris/08.png)
 
