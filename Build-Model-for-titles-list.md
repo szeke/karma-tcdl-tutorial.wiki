@@ -1,4 +1,4 @@
-# Build Model for `titles-list`
+# Build Model for `titleslist`
 
 We are going to build the model for this source step by step.
 
