@@ -4,6 +4,8 @@ JSON-LD is a file format for storing RDF that is much easier to read than XML-RD
 JSON-LD is becoming very popular, and Karma offers a super-nice way of formatting your RDF as JSON-LD records.
 
 ## Select `Export JSON`
+Click on `SourceResource1`. From the dialog, click on the `Export JSON` option from the menu Items on the left
+
 ![](images/review-jsonld/01.png)
 
 ## Specify Context
