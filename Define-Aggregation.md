@@ -5,7 +5,7 @@ Before defining the URIs, let's add one more class to the model as required by t
 ## Select `Add Incoming Link`
 
 We need an `Aggregation` class at the top of the model. 
-To add this class we can use the `Add Incoming Link` (there is another way too).
+To add this class we can use the `Add Incoming Link` (this is another way for add nodes and link. We earlier showed how to do so using the `Suggest` button). Click on `SourceResource1` and then click on `Add Incoming Link` button from the left menu.
 
 ![](images/aggregation/01.png)
 
