@@ -1,8 +1,6 @@
 # Setting Up Your Karma Home
 
-This is important to do to tell Karma the location of your ontologies.
-
-Suppose you download the zip for the tutorial and unpack it in `c:\tcdl`. The your Karma Home should be set to  `c:\tcdl\karma`.
+Suppose you download the zip for the tutorial and unpack it in `c:\tcdl`. 
 
 On my Mac I download the zip file to `/Users/szekely/github/karma-tcdl-tutorial`. Here is what the setup looks like:
 ```
@@ -13,7 +11,11 @@ LICENSE		README.md	datasets	karma		resources
 szeke:karma-tcdl-tutorial szekely> 
 ```
 
-Then, to set my Karma Home I go to the bottom left of the screen, click on the value for `Karma Home` and set it as follows:
+Copy the contents of the `karma` sub-folder to your `Web-Karma/vagrant/karma` directory. `Web-Karma` is the folder where you installed the vagrant version of Karma.
 
-![Setting the Karma home directory](images/setup/karma-home-setup.png)
+```
+> cd Web-Karma/vagrant/karma
+> cp -rf /Users/szekely/github/karma-tcdl-tutorial/karma/* ./
+```
 
+Now, refresh your page `http://localhost:8080`. This will load all the ontologies and settings for the tutorial.
