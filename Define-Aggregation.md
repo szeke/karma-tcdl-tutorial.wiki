@@ -28,7 +28,7 @@ The data provider is the same for every row in our spreadsheet.
 
 To add this type of link, we use `Add Outgoing Literal`, which means that we will specify a value to be used for all records in our source.
 
-![](images/aggregation/04.png)
+![](images/aggregation/01.png)
 
 We specify the value and the property we want to use.
 
