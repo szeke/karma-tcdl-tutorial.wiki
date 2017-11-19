@@ -19,6 +19,6 @@ We recommend right-clicking on the link to download the file to your work area.
 ![](images/save-work/02.png)
 
 We recommend that you store the model in the same directory where you have your source file, and also recommend you give it the same name.
-The files don't class because the model has extension `ttl`.
+The files don't clash because the model has extension `ttl`.
 
 ![](images/save-work/03.png)
