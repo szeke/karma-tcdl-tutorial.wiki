@@ -11,10 +11,10 @@ LICENSE		README.md	datasets	karma		resources
 szeke:karma-tcdl-tutorial szekely> 
 ```
 
-Copy the contents of the `karma` sub-folder to your `Web-Karma/vagrant/karma` directory. `Web-Karma` is the folder where you installed the vagrant version of Karma.
+Copy the contents of the `karma` sub-folder to your `<User home>/karma` directory. `<User home>/karma` is the folder that you see as the "Karma Home" in the footer of your Karma page `http://localhost:8080`.
 
 ```
-> cd Web-Karma/vagrant/karma
+> cd /Users/szekely/karma
 > cp -rf /Users/szekely/github/karma-tcdl-tutorial/karma/* ./
 ```
 
