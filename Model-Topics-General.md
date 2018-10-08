@@ -9,7 +9,7 @@ Using the techniques in the previous steps of the tutorial, you can construct a 
 I used `PyTransform` to split the `Topic-General` column into two columns based on the ` / ` as it says in the readme file that these are topic and sub-topic.
 I modeled each one as a SKOS concept and made the sub-topic narrower than the topic.
 
-I also used a `PyTransform` to create the URIs for the SKOS concepts, removing punctuation, etc. The objective is to make it so that all books that have the same tipics point to the same SKOS object.
+I also used a `PyTransform` to create the URIs for the SKOS concepts, removing punctuation, etc. The objective is to make it so that all books that have the same topics point to the same SKOS object.
 
 I defined a SKOS `ConceptScheme`, but I didn't define a URI for it.
 The URI of the `ConceptScheme` is the same for all rows. 
